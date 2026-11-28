@@ -76,6 +76,8 @@
 			<steamWorkshopUrl>steam://url/CommunityFilePage/3715049482</steamWorkshopUrl>
 		</li>
 	  </v1.6>
+
+	  <v1.7 />
 	</modDependenciesByVersion>
     <loadBeforeByVersion>
         <v1.6 />
@@ -110,8 +112,13 @@
 		<li>ferny.BetterArchitect</li>
 		<li>Van.DATools</li>
 	  </v1.6>
+
+	  <v1.7>
+		<li>Ludeon.Anomaly</li>
+	  </v1.7>
 	</loadAfterByVersion>
     <incompatibleWithByVersion>
         <v1.6 />
+		<v1.7 />
     </incompatibleWithByVersion>
 </ModMetaData>

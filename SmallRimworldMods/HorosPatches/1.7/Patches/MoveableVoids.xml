@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="WarpedObelisk"]</xpath>
+    <value>
+        <minifiedDef>MinifiedThing</minifiedDef>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="WarpedObelisk"]/statBases</xpath>
+    <value>
+        <Mass>67</Mass>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[@Name="WarpedObelisk"]</xpath>
+    <value>
+        <thingCategories><li>BuildingsSpecial</li></thingCategories>
+    </value>
+  </Operation>
+</Patch>
